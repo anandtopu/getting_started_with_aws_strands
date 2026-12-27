@@ -1,8 +1,10 @@
-# Getting started with AWS Strands
+# Strands Agents Course: Build AI Agents on AWS with Python
+
+[![CI](https://github.com/anandtopu/getting_started_with_aws_strands/actions/workflows/ci.yml/badge.svg)](https://github.com/anandtopu/getting_started_with_aws_strands/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 A hands-on course for Python learners building their first AI agent. You will build the **Nimbus assistant** for a fictional travel company, then add tools, retrieval, memory, approvals, evaluation and AWS deployment.
 
-**Delivery status: Phase 8 / course content delivered.** The 22 core modules and four bonus modules include 130 focused examples, 26 use cases, 78 exercise/solution pairs, 26 notebooks, quizzes and tests. Five checkpoints lead to five complete [capstone reference projects](capstones/README.md). Ten optional CDK apps accompany the AWS labs. See the [verification record](docs/VERIFICATION_NOTES.md) and [definition of done](docs/DEFINITION_OF_DONE.md) for executed checks and remaining live-service verification.
+The 22 core modules and four bonus modules include 130 focused examples, 26 use cases, 78 exercise/solution pairs, 26 notebooks, quizzes and tests. Five checkpoints lead to five complete [capstone reference projects](capstones/README.md). Ten optional CDK apps accompany the AWS labs. See the [verification record](docs/VERIFICATION_NOTES.md) and [definition of done](docs/DEFINITION_OF_DONE.md) for executed checks and remaining live-service verification.
 
 ```mermaid
 flowchart LR
@@ -178,3 +180,10 @@ See [contributing](CONTRIBUTING.md), the [code of conduct](CODE_OF_CONDUCT.md), 
 - [B4 Current release features](modules/bonus/B4_whats_new/README.md)
 - [Five capstones](capstones/README.md), including the Nimbus Support Copilot
 - [Printable tier references](cheatsheets/README.md), [glossary](docs/GLOSSARY.md) and [troubleshooting](docs/TROUBLESHOOTING.md)
+
+## Related projects
+
+- [MCP course](https://github.com/anandtopu/getting_started_with_mcp): build Model Context Protocol servers, clients and hosts
+- [Agent2Agent (A2A) course](https://github.com/anandtopu/getting_started_with_Agent2AgentProtocol): connect independent agents
+- [LangGraph course](https://github.com/anandtopu/getting_started_with_langgraph): stateful agent workflows with 486 graded tasks
+- [Vector database course](https://github.com/anandtopu/getting_started_with_vector_databases): embeddings, semantic search and RAG
